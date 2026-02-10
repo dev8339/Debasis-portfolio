@@ -2,7 +2,7 @@
 
 A sleek, modern, and fully responsive portfolio website designed to showcase my web development journey, technical skills, and creative projects.
 
-[View Live Demo](https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPO-NAME/)
+[View Live Demo] -( https://dev8339.github.io/Debasis-portfolio/)
 
 ---
 
